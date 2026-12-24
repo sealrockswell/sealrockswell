@@ -6,7 +6,7 @@ I design digital experiences that make complex technology feel simple, intuitive
 
 Over 15+ years, I've helped shape consumer and enterprise products at **Netflix**, **Amazon Prime Video**, **LinkedIn**, and beyond. My work spans streaming, cross-platform consumer experiences, commerce, personalization, and design leadership. I combine hands-on interaction design, including embedded touchscreen interfaces and on-device testing, with AI-assisted design and engineering. I also founded WebLab UX, an independent studio delivering commercial digital experiences from strategy through functional implementation.
 
-[**Portfolio**](https://sealspace.com) · [**Live resume**](https://sealrockswell.github.io/resume/) · [**Resume PDF**](https://sealspace.com/pdf/2027_Matthew_Kearney_Resume.pdf) · [**LinkedIn**](https://www.linkedin.com/in/matthewkearneydesign/) · [**Creative studio repo**](https://github.com/sealrockswell/mattseal) · [**WebLab UX**](https://weblabux.com/)
+[**Portfolio**](https://sealspace.com) · [**Live resume**](https://sealrockswell.github.io/resume/) · [**Resume PDF**](https://sealspace.com/pdf/2027_Matthew_Kearney_Resume.pdf) · [**LinkedIn**](https://www.linkedin.com/in/matthewkearneydesign/) · [**WebLab UX**](https://weblabux.com/) · [**Creative studio repo**](https://github.com/sealrockswell/mattseal)
 
 ---
 
